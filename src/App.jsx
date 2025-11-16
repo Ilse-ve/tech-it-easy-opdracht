@@ -21,40 +21,51 @@ function App() {
     }
     return (
         <>
-            <header className="boxOne">
+            <header id="header" className="outerContainerOne">
                 <div>
                 <h1>Tech it easy dashboard</h1>
-                    <p>Verkoopoverzicht</p>
                 </div>
             </header>
             <main>
-            <div className="boxTwo">
-                <article className="smallBoxOne">
-                <p>Er zijn {sumSold} producten verkocht</p>
+                <div id="verkoop" className="outerContainerOne">
+                    <h2>Verkoopoverzicht</h2>
+                </div>
+            <div className="outerContainerTwo">
+                <article id="sold" className="smallBox">
+                <h5>Aantal verkochte producten</h5>
+                    <p className="numbers">{sumSold}</p>
                 </article>
-                <article className="smallBoxTwo">
-                    <p>Er zijn {sumStock} producten ingekocht</p>
+                <article id="stock" className="smallBox">
+                    <h5>Aantal ingekochten producten</h5>
+                    <p className="numbers">{sumStock}</p>
                 </article>
-                <article className="smallBoxThree">
-                   <p>Er zijn {sumStock-sumSold} verkoopbare producten </p>
+                <article id="forSale" className="smallBox">
+                   <h5>Aantal te verkopen producten</h5>
+                    <p className="numbers">{sumStock-sumSold}</p>
                 </article>
             </div>
-                <div>
-                    <h3>Best verkochte tv</h3>
+                <div className="outerContainerTwo">
+                <h3>Best verkochte tv</h3>
+                </div>
+                <div id="tvInfoFull" className="outerContainerTwo">
                     <img src={television} alt="Televisie scherm"/>
+                    <article id="tvInformation" className="smallBox">
                     <p> {tvInformation}</p>
                     <p> {priceTv}</p>
                     <p> {screensizes(bestSellingTv.availableSizes)}</p>
                     <p> <img className="check" src={check}/> wifi <img className="minus" src={minus}/> speech <img className="check" src={check}/> hdr <img className="check" src={check}/> bluetooth <img className="minus" src={minus}/> ambilight
                     </p>
+                    </article>
                 </div>
-                <div>
+                <div className="outerContainerTwo">
                    <button type="button" onClick={mostSold}>Meest verkocht eerst</button>
                     <button type="button" onClick={cheapest}>Goedkoopste eerst</button>
                     <button type="button" onClick={sport}>Meest geschikt voor sport eerst</button>
                 </div>
             </main>
+            <footer>
 
+            </footer>
         </>
     )
 }

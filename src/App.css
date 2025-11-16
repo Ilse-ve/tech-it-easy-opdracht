@@ -1,34 +1,58 @@
-.boxOne {
+/* Global styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #022E2B;
+    font-family: Roboto, Arial, Helvetica;
+}
+
+/* Typogrophy */
+h1 {
+    margin-bottom: 19px;
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+h2, h3 {
+    margin: 5px;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+h5 {
+    font-size: 0.9rem;
+    font-weight: 300;
+}
+.numbers {
+    font-size: 2rem;
+}
+/* Reuseables */
+
+.outerContainerOne {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 20px;
 }
 
-.boxTwo {
+.outerContainerTwo {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    margin-top: 30px;
 }
 
-.smallBoxOne {
-    border: 2px solid forestgreen;
-    background-color: lightgreen;
-    color: forestgreen;
+.smallBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     width: 300px;
-}
-
-.smallBoxTwo {
-    border: 2px solid blue;
-    background-color: aqua;
-    color: blue;
-    width: 300px;
-}
-
-.smallBoxThree {
-    border: 2px solid red;
-    background-color: lightpink;
-    color: red;
-    width: 300px;
+    height: 195px;
+    margin: 17px;
+    background-color: #95E3E6;
 }
 
 .check {
@@ -39,4 +63,49 @@
     width: 10px;
 }
 
+button {
+    font-size: 13px;
+    border: 1px solid #79B9BC;
+    background-color: #D5F7F9;
+    font-weight: 400;
+    border-radius: 50px;
+    padding: 25px 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
 
+/*Areas*/
+/*Header*/
+#header {
+    background-color: #D5F7F9;
+    height: 190px;
+}
+/*main*/
+#verkoop {
+    height: 60px;
+    background-color: #D5F7F9;
+}
+
+#sold {
+    border: 3px solid #79B9BC;
+}
+
+#stock {
+    border: 3px solid #79B9BC;
+}
+
+#forSale {
+    border: 3px solid #79B9BC;
+}
+
+#tvInfoFull {
+    background-color: #EBF9FA;
+}
+
+#tvInformation {
+    background-color: #EBF9FA;
+    width: 500px;
+    margin-left: 30px;
+}
+
+/*footer*/
